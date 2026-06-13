@@ -1,0 +1,9 @@
+{
+  "name": "clawquake",
+  "version": "0.0.1",
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}

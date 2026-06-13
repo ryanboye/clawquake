@@ -1,0 +1,21 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>clawquake</title>
+  <style>
+    body { margin: 0; background: #15171c; color: #e2e8f0; font-family: monospace; overflow: hidden; }
+    #hud { position: fixed; top: 8px; left: 10px; pointer-events: none; text-shadow: 0 1px 2px #000; }
+    #cross { position: fixed; top: 50%; left: 50%; transform: translate(-50%,-50%); pointer-events: none; }
+    #click { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center;
+             background: #15171ccc; cursor: pointer; }
+  </style>
+  <script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.165.0/build/three.module.js" } }</script>
+</head>
+<body>
+  <div id="hud">clawquake v0</div>
+  <div id="cross">+</div>
+  <div id="click">click to play (WASD + mouse, space = jump)</div>
+  <script type="module" src="/client/main.js"></script>
+</body>
+</html>
